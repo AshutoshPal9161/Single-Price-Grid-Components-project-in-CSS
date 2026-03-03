@@ -1,0 +1,175 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: cursive;
+    background-color: hsl(225, 100%, 94%);
+    padding: 2rem;
+}
+
+.main-contanier {
+    width: 700px;
+    margin: 50px auto;
+    /* border: 1px solid rgb(5, 10, 21); */
+    box-shadow: 0 0px 9px 1px rgba(0, 0, 0, 0.1);
+    border-radius: 0.5rem;
+}
+
+.card {
+    width: 100%;
+    display: flex;
+    /* align-items: ;
+    justify-content: center; */
+    flex-direction: column;
+    padding: 2rem;
+    background-color: white;
+    gap: 0.5rem;
+    border-radius: 0.5rem;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+    
+}
+
+.card .title {
+    font-size: 1.9rem;
+    font-weight: 600;
+    color: hsl(227, 35%, 25%);
+    margin-bottom: 1.2rem;
+}
+
+.card .description {
+    color: hsl(227, 35%, 25%);
+    font-size: 1.1rem;
+    font-weight: 500;
+    opacity: 0.7;
+}
+
+.card .free {
+    color: hsl(79, 87%, 50%);
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+
+}
+
+.second-card-container {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    color: white;
+    padding: 0;
+    gap: 0;
+    border-bottom-left-radius: 0.5rem;
+    border-bottom-right-radius: 0.5rem;
+}
+
+.first-card {
+    background-color: hsl(179, 62%, 43%);
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+    justify-content: center;
+    padding: 2rem;
+    border-bottom-left-radius: 0.5rem;
+}
+
+.first-card .title {
+    color: white;
+    font-size: 1.1rem;
+}
+
+.first-card .price {
+    color: white;
+    font-size: 2.0rem;
+    font-weight: 600;
+    margin: 0.5rem 0;
+}
+
+.first-card .per-month {
+    font-size: 1.2rem;
+    color: white;
+    margin-left: 0.7rem;
+}
+
+.first-card .description {
+    color: white;
+    font-size: 1.1rem;
+    margin-top: 0.5rem;
+    margin-bottom: 1.5rem;
+    
+}
+
+.first-card .btn {
+    background-color: hsl(85, 88%, 49%);
+    color: white;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 0.2rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    
+}
+
+.second-card {
+    background-color: hsl(218, 22%, 67%);
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+    /* justify-content: center; */
+    padding: 0rem 4rem 2rem 2rem;
+    border-bottom-right-radius: 0.5rem;
+}
+
+.second-card .title {
+    color: white;
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+    margin-top: 2rem;
+}
+
+.second-card .description {
+    color: white;
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+
+}
+
+.second-card .description,
+.first-card .description,
+.per-month {
+    opacity: 0.6;
+}
+
+
+@media (max-width: 768px) {
+    .main-contanier {
+        width: 100%;
+        margin: 20px auto;
+    }
+
+    .second-card-container {
+        flex-direction: column;
+    }
+
+    .first-card,
+    .second-card {
+        width: 100%;
+    }
+
+    .first-card {
+        border-bottom-left-radius: 0;
+        border-bottom-right-radius: 0;
+    }
+        .second-card {
+            border-bottom-left-radius: 0.5rem;
+            border-top-right-radius: 0;
+        }
+}
